@@ -29,11 +29,11 @@ public class LoginResponse {
 		this.image = image;
 	}
 
-	public String getAcessToken() {
+	public String getAccessToken() {
 		return accessToken;
 	}
 
-	public void setAcessToken(String accessToken) {
+	public void setAccessToken(String accessToken) {
 		this.accessToken = accessToken;
 	}
 
