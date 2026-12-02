@@ -4,7 +4,7 @@ import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
-import com.api.filter.ExtentReportSetup;
+import com.api.utility.ExtentReportSetup;
 import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.Status;
 
