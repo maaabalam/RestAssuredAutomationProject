@@ -2,7 +2,7 @@ package com.api.base;
 
 import org.apache.http.params.CoreConnectionPNames;
 
-import com.api.filter.FilterManager;
+import com.api.utility.FilterManager;
 
 import io.restassured.RestAssured;
 import io.restassured.config.HttpClientConfig;

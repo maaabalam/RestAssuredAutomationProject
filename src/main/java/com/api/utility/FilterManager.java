@@ -1,4 +1,4 @@
-package com.api.filter;
+package com.api.utility;
 
 import com.aventstack.extentreports.Status;
 import io.restassured.filter.Filter;
